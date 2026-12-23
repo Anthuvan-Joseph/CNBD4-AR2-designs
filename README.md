@@ -79,7 +79,7 @@ Both datasets are taken from the R package `agridat`, version 1.27 (Wright, 2025
 
 If you use this code, please cite the paper above and this archive:
 
-> Jeevitha, M., Amala Revathy, S. and Benjamin, A. J. (2026). Code and data for "Optimal circular neighbor balanced designs for total effects under undirectional interference and second-order autoregressive errors". Zenodo. https://doi.org/ZENODO_DOI
+> Jeevitha, M., Amala Revathy, S. and Benjamin, A. J. (2026). Code and data for "Optimal circular neighbor balanced designs for total effects under undirectional interference and second-order autoregressive errors". Zenodo. https://doi.org/10.5281/zenodo.25571231
 
 ## License
 
