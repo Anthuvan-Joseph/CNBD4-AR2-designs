@@ -1,0 +1,24 @@
+k	rho1	rho2	p	b	sequences	completely_symmetric	efficiency	efficiency_CNBD4
+7	-0.5	0.2	5	20	1xaabbccd	True	1.0000	0.8146
+7	-0.5	0.2	7	42	1xaabbccd	True	1.0000	0.8146
+7	0.0	0.0	5	200	9xaaabbbc+1xaaabcbc	True	1.0000	0.7743
+7	0.0	0.0	5	20	1xaaabbbc	True	0.9956	0.7743
+10	0.0	0.0	5	80	3xaaaabbbccc+1xaaabbbcdcd	True	0.9999	0.6349
+10	-0.5	0.2	5	100	4xaaaabbbbcc+1xaaaabbcbcc	True	1.0000	0.6510
+15	0.0	0.0	5	200	9xaaaabbbbccccddd+1xaaaabbbbcdcdede	True	1.0000	0.5522
+15	0.0	0.0	5	20	1xaaaabbbbccccddd	True	0.9940	0.5522
+15	-0.5	0.2	5	60	2xaaaabbbbccccddd+1xaaaaabbbbccdcdd	True	0.9999	0.5424
+
+best single sequence over grid
+k	min	median
+5	0.983	1.000
+6	0.920	0.999
+7	0.942	0.998
+8	0.954	0.995
+9	0.954	0.997
+10	0.959	0.998
+11	0.960	0.992
+12	0.948	0.992
+13	0.951	0.996
+14	0.949	0.994
+15	0.949	0.993

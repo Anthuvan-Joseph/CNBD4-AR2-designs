@@ -1,0 +1,10 @@
+p=37 k=8 b=333 multipliers=[1, 7, 9, 10, 12, 16, 26, 33, 34] x=[3, 15, 10, 32, 28, 33, 21, 11]
+balanced block design: True
+neighbour balanced at distance 1: True
+neighbour balanced at distance 2: True
+neighbour balanced at distance 3: False
+neighbour balanced at distance 4: False
+rho1=0.0 rho2=0.0: completely symmetric=True offdiag=[-0.416667,-0.416667] trace=555.000000 bound=555.000000
+rho1=0.3 rho2=0.0: completely symmetric=False offdiag=[-0.357548,-0.299529] trace=437.613014 bound=437.630537
+rho1=0.6 rho2=0.0: completely symmetric=False offdiag=[-0.363501,-0.253714] trace=411.065367 bound=411.111111
+rho1=-0.5 rho2=0.0: completely symmetric=False offdiag=[-0.743458,-0.559759] trace=867.942387 bound=868.178571

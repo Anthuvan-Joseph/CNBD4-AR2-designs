@@ -1,0 +1,45 @@
+k	rho1	rho2	x_star	c_star	design
+5	0.0	0.0	-0.3618	0.6910	0.955 aabcd + 0.045 abcde
+5	0.5	0.3	-0.3595	1.1260	0.012 aabbc + 0.988 aabcd
+5	0.3	-0.3	-0.3216	0.3869	0.959 aabbc + 0.041 aabcd
+5	-0.5	0.2	-0.4300	0.9334	abcde
+6	0.0	0.0	-0.3943	1.1340	0.902 aabbcd + 0.098 aabcde
+6	0.5	0.3	-0.3871	1.5056	0.139 aabbcc + 0.861 aabbcd
+6	0.3	-0.3	-0.3238	0.6732	0.980 aabbcd + 0.020 aabcde
+6	-0.5	0.2	-0.5182	1.6515	0.114 aabbcc + 0.886 aabbcd
+7	0.0	0.0	-0.4053	1.7219	0.901 aaabbbc + 0.099 aaabcbc
+7	0.5	0.3	-0.3810	1.8864	0.967 aaabbbc + 0.033 aaabcbc
+7	0.3	-0.3	-0.3318	1.1137	0.280 aaabbcc + 0.720 aaabbbc
+7	-0.5	0.2	-0.5464	2.4342	aabbccd
+8	0.0	0.0	-0.4133	2.3402	0.873 aaabbbcc + 0.127 ababcdcd
+8	0.5	0.3	-0.3823	2.1656	0.888 aaabbbcc + 0.112 ababcdcd
+8	0.3	-0.3	-0.3460	1.6679	0.976 aaabbbcc + 0.024 ababcdcd
+8	-0.5	0.2	-0.5773	3.3001	0.740 aaabbbcc + 0.260 ababcdcd
+9	0.0	0.0	-0.4281	3.0621	0.908 aaabbbccc + 0.092 ababcdcde
+9	0.5	0.3	-0.3856	2.4874	0.916 aaabbbccc + 0.084 ababcdcde
+9	0.3	-0.3	-0.3430	2.3114	aaabbbccc
+9	-0.5	0.2	-0.5989	4.3393	0.924 aaaabbbbc + 0.076 aaaabbcbc
+10	0.0	0.0	-0.4208	3.6753	0.768 aaaabbbccc + 0.232 aaabbbcdcd
+10	0.5	0.3	-0.3814	2.7546	0.893 aaabbbcccd + 0.107 aaabbbcdcd
+10	0.3	-0.3	-0.3524	2.8387	0.997 aaaabbbccc + 0.003 aaabbbcdcd
+10	-0.5	0.2	-0.6032	5.4639	0.800 aaaabbbbcc + 0.200 aaaabbcbcc
+11	0.0	0.0	-0.4294	4.3325	0.803 aaaabbbbccc + 0.197 aaaabbbcdcd
+11	0.5	0.3	-0.3827	3.0329	0.858 aaabbbcccdd + 0.142 aaabcbcdede
+11	0.3	-0.3	-0.3589	3.4348	0.987 aaaabbbbccc + 0.013 aaabbbcdcdc
+11	-0.5	0.2	-0.6229	6.6370	0.860 aaaabbbbccc + 0.140 aababbcdccd
+12	0.0	0.0	-0.4369	5.0636	0.926 aaabbbcccddd + 0.074 ababcdcdefef
+12	0.5	0.3	-0.3848	3.3584	0.919 aaabbbcccddd + 0.081 ababcdcdefef
+12	0.3	-0.3	-0.3562	4.0866	0.495 aaaabbbbcccc + 0.505 aaabbbcccddd
+12	-0.5	0.2	-0.6391	7.9890	0.897 aaaabbbbcccc + 0.103 aababbccdcdd
+13	0.0	0.0	-0.4410	5.7479	0.851 aaaabbbcccddd + 0.149 aaaabbbbcdcdc
+13	0.5	0.3	-0.3816	3.6242	0.819 aaabbbcccddde + 0.181 aaabbbcccdede
+13	0.3	-0.3	-0.3554	4.7026	0.248 aaaaabbbbcccc + 0.752 aaaabbbcccddd
+13	-0.5	0.2	-0.6340	9.0856	0.971 aaaabbbbccccd + 0.029 aaaabbbbcdccd
+14	0.0	0.0	-0.4444	6.4780	0.889 aaaabbbbcccddd + 0.111 aaaabbbbcdcdcd
+14	0.5	0.3	-0.3829	3.9015	0.827 aaabbbcccdddee + 0.173 aaabbbcdcdefef
+14	0.3	-0.3	-0.3638	5.3678	0.979 aaaaabbbbbcccc + 0.021 aaaabbbbcdcdcd
+14	-0.5	0.2	-0.6192	10.2025	0.719 aaaaabbbbbcccc + 0.281 aaaabbbbccdcdd
+15	0.0	0.0	-0.4478	7.2435	0.905 aaaabbbbccccddd + 0.095 aaaabbbbcdcdede
+15	0.5	0.3	-0.3850	4.2272	0.899 aaabbbcccdddeee + 0.101 aaabcbcdedefgfg
+15	0.3	-0.3	-0.3673	6.0807	0.985 aaaaabbbbbccccc + 0.015 aaaaabbbbcdcdcd
+15	-0.5	0.2	-0.6375	11.3946	0.690 aaaabbbbccccddd + 0.310 aaaaabbbbccdcdd

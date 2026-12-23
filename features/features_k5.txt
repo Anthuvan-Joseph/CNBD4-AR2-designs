@@ -1,0 +1,12 @@
+5 5 5 5 25 aaaaa
+3 3 3 3 17 aaaab
+3 1 1 3 13 aaabb
+2 1 1 2 11 aaabc
+1 3 3 1 13 aabab
+1 2 2 1 11 aabac
+2 0 0 2 9 aabbc
+1 1 1 1 9 aabcb
+1 0 0 1 7 aabcd
+0 2 2 0 9 ababc
+0 1 1 0 7 abacd
+0 0 0 0 5 abcde
